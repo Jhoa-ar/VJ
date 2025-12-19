@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>VMVM</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #ff4d6d, #ff8fa3);
+            overflow-x: hidden;
+            color: white;
+        }
+
+        h1 {
+            font-weight: 600;
+        }
+
+        .card-custom {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.3);
+            transition: transform 0.4s;
+        }
+
+        .card-custom:hover {
+            transform: translateY(-10px);
+        }
+
+        .btn-love {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+            border-radius: 30px;
+            padding: 10px 25px;
+            transition: all 0.4s;
+        }
+
+        .btn-love:hover {
+            background: white;
+            color: #ff4d6d;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Corazones */
+        .heart {
+            position: fixed;
+            top: -10px;
+            font-size: 20px;
+            animation: fall linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh);
+            }
+        }
+
+        input {
+            border-radius: 20px !important;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Corazones -->
+<script>
+    function crearCorazon() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (2 + Math.random() * 3) + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 5000);
+    }
+
+    setInterval(crearCorazon, 300);
+</script>
+
+<div class="container text-center py-5">
+    <h1 class="mb-4">RAZONES POR LAS QUE TE AMO...💞</h1>
+    <p class="mb-5">Descubre cada boton.. "princesa" 💞</p>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>💞 Razón 1</h4>
+                <p>Algo que admiro de ti</p>
+                <button class="btn-love" onclick="mostrar('r1')">Descubrir</button>
+                <p id="r1" class="mt-3 hidden">
+                    Admiro tu forma de ser, admiro la manera en la que puedes solucionar las cosas de manera rapida, me gusta mucho mucho lo dedicado que eres en lo que haces... TE AMO
+                </p>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>💞 Razón 2</h4>
+                <p>Un recuerdo especial</p>
+                <button class="btn-love" onclick="mostrar('r2')">Recordar</button>
+                <p id="r2" class="mt-3 hidden">
+                    Te acuerdas cuando me acompañaste a mi casa despues de pasar clases en el CEA y hablando hablando me dijiste tengo algo de ti? y yo me asuste pense que era mi gloss pero me robaste un besooo, eso no lo esperabaaa
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>💞 Razón 3</h4>
+                <p>La persona increible que eres...</p>
+                <button class="btn-love" onclick="mostrar('r3')">Descubrir</button>
+                <p id="r3" class="mt-3 hidden">
+                    Tu forma de pensar, de actuar y la manera en la que resuelves las cosas, me encanta!!
+                    Tu sonrisaa me fascinaa, la manera en la que me besas es algo unico y diferente, simplemente tu me encantass..
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>💞 Razón 4</h4>
+                <p>Sexual</p>
+
+                <button class="btn-love" onclick="mostrar('r4')">
+                    Recordar
+                </button>
+
+                <!-- DISCURSO -->
+                <div id="r4" class="mt-3 hidden">
+                    <p>
+                        La primera vez fue algo muy especial, me encantó que fue contigo.
+                        La manera en que me haces sentir tan especial cuando estamos en esa
+                        situación se siente única y sincera… además de lo rico que es JAJAJA 💕
+                    </p>
+
+                    <!-- BOTÓN DEBAJO DEL DISCURSO -->
+                    <a href="galeria.html" class="btn-love d-block text-center mt-3">
+                        Ver más 💖
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>💞 Razón 5</h4>
+                <p>Wally y Basquet</p>
+                <button class="btn-love" onclick="mostrar('r5')">Descubrir</button>
+                <p id="r5" class="mt-3 hidden">
+                    Amo pasar tiempo contigo, amo la manera en la que los dos conectamos en los deportes, lo que chismeamos, talves estoy un poco mal de la cabeza pero quiero tenerte para siempre en mi vida.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-custom p-4">
+                <h4>🎂 Razón 6</h4>
+                <p>Mensaje final</p>
+                <button class="btn-love" onclick="mostrar('r6')">Abrir</button>
+
+                <div id="r6" class="hidden mt-3">
+                    <p>
+                        Feliz cumpleaños mi amor 💕<br>
+                        Talves el dia de hoy no este contigo festejando yo queria ir a un lugar mas privadoo... pero bueno espero la pases bonito con tu familia y sobre todo espero te guste mucho el regalo no sabia bien si te gustaria pero quise arriesgarme, lo olvides lo mucho que te amo yyy<br>
+                        PSDT: Tranquilo se arreglara lo de tu trabajo, tu puedes precioso.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function mostrar(id) {
+        document.getElementById(id).classList.toggle("hidden");
+    }
+</script>
+
+</body>
+</html>
+ 
